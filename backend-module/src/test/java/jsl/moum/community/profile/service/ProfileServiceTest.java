@@ -52,7 +52,7 @@ class ProfileServiceTest {
                 .password("****")
                 .email("****")
                 .teams(new ArrayList<>())
-                .records(new ArrayList<>())
+                //.records(new ArrayList<>())
                 .profileImageUrl("old.jpg")
                 .build();
 
