@@ -31,7 +31,7 @@ public class PerformArticleDto {
         private String performanceLocation;
         private Date performanceStartDate;
         private Date performanceEndDate;
-        private int performancePrice;
+        private Integer performancePrice;
         private String performanceImageUrl;
         private List<Integer> membersId;
         private int teamId;
@@ -64,7 +64,7 @@ public class PerformArticleDto {
         private final String performanceLocation;
         private final Date performanceStartDate;
         private final Date performanceEndDate;
-        private final int performancePrice;
+        private final Integer performancePrice;
         private final String performanceImageUrl;
         //private final List<MemberDto.Response> members;
         private final List<Integer> membersId;
