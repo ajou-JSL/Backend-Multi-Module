@@ -15,7 +15,7 @@ spring:
     url: jdbc:mysql://localhost:3306/moum?useSSL=false&serverTimezone=Asia/Seoul&characterEncoding=UTF-8&allowPublicKeyRetrieval=true
     #url: jdbc:mysql://{공인IP}:{원격서버mysql포트}/test0831?useSSL=false&serverTimezone=Asia/Seoul&characterEncoding=UTF-8&allowPublicKeyRetrieval=true
     username: root
-    password: "****"
+    password: 
 
   servlet:
     multipart:
@@ -46,8 +46,8 @@ spring:
   mail:
     host: smtp.naver.com #smtp ?? ??
     port: 465 # ?? ???? ??
-    username: "****" #??? ???
-    password: "****" #??? ????
+    username:  #??? ???
+    password:  **** ????
     properties:
       mail:
         smtp:
@@ -79,15 +79,15 @@ ncp:
   object-storage:
     endpoint: https://kr.object.ncloudstorage.com
     region: kr-standard
-    access-key: "****"
-    secret-key: "****"
+    access-key: 
+    secret-key: 
     bucket: moumstorage
 
 naver:
 #  client-id
-  X-NCP-APIGW-API-KEY-ID: 3kitedtcgg
+  X-NCP-APIGW-API-KEY-ID: 
 #  client-secret
-  X-NCP-APIGW-API-KEY: "****"
+  X-NCP-APIGW-API-KEY: 
 #  Naver Maps API url
   maps-api-url: https://naveropenapi.apigw.ntruss.com
 
